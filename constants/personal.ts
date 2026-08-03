@@ -219,12 +219,12 @@ export const experienceSource = [
   },
   {
     id: "exp-ktech-nlp",
-    timelineLabel: "2024–25",
+    timelineLabel: "2025",
     role: "Machine Learning Engineer",
     company: "Ktech Products",
     companyShort: "Ktech",
-    period: "Jan 2024 – Sep 2025",
-    tenureLabel: "~1.5 years",
+    period: "Mar 2025 – Sep 2025",
+    tenureLabel: "~7 months",
     description:
       "Took full ownership of the transcript processing system and served as the core architect, building 40+ pipelines to handle over 8,000 different college transcript formats. Achieved a **92% automated extraction success rate** using a multi-stage LLM verification loop running locally on AWS.",
     color: "#C026D3",
@@ -239,12 +239,12 @@ export const experienceSource = [
   },
   {
     id: "exp-ktech-sbctc",
-    timelineLabel: "2021–23",
+    timelineLabel: "2021–25",
     role: "Senior Software Engineer (Java / Full Stack)",
     company: "Ktech Products",
     companyShort: "Ktech",
-    period: "May 2021 – Dec 2023",
-    tenureLabel: "~2.5 years",
+    period: "May 2021 – Mar 2025",
+    tenureLabel: "~3.8 years",
     description:
       "Architected 1 highly scalable Java Spring Boot enterprise system and supported 2 MEAN/MERN projects for the Washington State Board for Community and Technical Colleges (SBCTC). Integrated 15 new colleges into the portal, drove a **30% increase in application success rate**, and maintained **99.9% system uptime**.",
     color: "#3B82F6",
