@@ -38,7 +38,7 @@ export type Experience = {
   role: string;
   /** Full company line on card */
   company: string;
-  /** Short name for the live counter (e.g. Clode) */
+  /** Short name for the live counter (e.g. Aramb) */
   companyShort: string;
   /** Full dates on card header */
   period: string;

@@ -199,13 +199,13 @@ export const projectsSource = [
 
 export const experienceSource = [
   {
-    id: "exp-clode",
+    id: "exp-aramb",
     timelineLabel: "2025–26",
-    role: "Frontend Lead / Developer",
-    company: "Clode",
-    companyShort: "Clode",
-    period: "Nov 2025 – Mar 2026",
-    tenureLabel: "~5 months",
+    role: "Senior Frontend Lead / Software Engineer",
+    company: "Aramb — London, UK (Remote, 1-Year Contract)",
+    companyShort: "Aramb",
+    period: "Nov 2025 – Oct 2026",
+    tenureLabel: "1 year",
     description:
       "Led frontend architecture for an AI agent platform. Moved from REST polling to **Socket.io**, cutting API requests by **35%**, and built a service visualization canvas that handles 100+ nodes without the UI choking.",
     color: "#A855F7",
